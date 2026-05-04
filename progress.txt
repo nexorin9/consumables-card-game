@@ -1,0 +1,22 @@
+# 耗材套包卡组谜题器 - 执行进度
+
+## 任务完成状态
+
+| Task ID | Title | Status |
+|---------|-------|--------|
+| 4 | 实现卡组数据结构与洗牌算法 | ✅ 完成 |
+| 5 | 实现患者上下文与诊断数据 | ✅ 完成 |
+| 6 | 实现游戏回合管理 | ✅ 完成 |
+| 7 | 实现玩家状态管理 | 🔄 待开始 |
+
+## 进度摘要
+
+- **已完成**: 6 / 23 (26.1%)
+- **进行中**: 0
+- **待开始**: 19
+
+## 最近更新
+
+- 2026-04-28: Task 6 完成 - 实现游戏回合管理：TurnManager 实现完整状态机(DEALING→SELECTING→VALIDATING→SCORING→GAME_OVER)，13 个测试用例全部通过 (--forceExit)
+- 2026-04-28: Task 5 完成 - 实现患者上下文与诊断数据：PatientGenerator 完成从 data/patients.json（15 条患者）加载数据，支持按科室/手术类型过滤，实现 getContextualValidCards() 过滤合法卡，23 个测试用例全部通过
+- 2026-04-28: Task 4 完成 - 实现卡组数据结构与洗牌算法：Card, CardDeck, CardHand 类完整实现；Fisher-Yates 洗牌算法；20 个测试用例全部通过
